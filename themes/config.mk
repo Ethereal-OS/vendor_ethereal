@@ -268,6 +268,3 @@ PRODUCT_PACKAGES += \
     VolumeOutline \
     VolumeShadedLayer \
     VolumeAOSPRevamped
-
-PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,vendor/ethereal/themes/fonts/overlays,$(TARGET_COPY_OUT_PRODUCT)/fonts)
