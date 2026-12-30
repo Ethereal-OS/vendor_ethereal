@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ethereal treats INTERNET as a runtime permission. Keep defaults user-revocable. -->
+<exceptions>
+    <exception package="org.eu.droid_ng.jellyfish">
+        <permission name="android.permission.INTERNET" fixed="false"/>
+    </exception>
+    <exception package="com.android.providers.downloads">
+        <permission name="android.permission.INTERNET" fixed="false"/>
+    </exception>
+    <exception package="com.android.documentsui">
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false"/>
+    </exception>
+    <exception package="org.lineageos.glimpse">
+        <permission name="android.permission.READ_MEDIA_IMAGES" fixed="false"/>
+        <permission name="android.permission.READ_MEDIA_VIDEO" fixed="false"/>
+    </exception>
+    <exception package="org.akanework.gramophone">
+        <permission name="android.permission.READ_MEDIA_AUDIO" fixed="false"/>
+    </exception>
+    <exception package="com.android.contacts">
+        <permission name="android.permission.READ_CONTACTS" fixed="false"/>
+        <permission name="android.permission.WRITE_CONTACTS" fixed="false"/>
+    </exception>
+    <exception package="org.lineageos.etar">
+        <permission name="android.permission.READ_CALENDAR" fixed="false"/>
+        <permission name="android.permission.WRITE_CALENDAR" fixed="false"/>
+    </exception>
+</exceptions>

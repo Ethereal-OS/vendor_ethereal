@@ -74,6 +74,10 @@ PRODUCT_COPY_FILES += \
 $(foreach f,$(wildcard vendor/ethereal/prebuilt/common/etc/init/*.rc),\
 	$(eval PRODUCT_COPY_FILES += $(f):$(TARGET_COPY_OUT_SYSTEM)/etc/init/$(notdir $f)))
 
+# Revocable runtime defaults for the bundled apps.
+PRODUCT_COPY_FILES += \
+    vendor/ethereal/config/permissions/default-permissions-ethereal.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions-ethereal.xml
+
 # Privapp permissions
 PRODUCT_COPY_FILES += \
     vendor/ethereal/config/permissions/privapp-permissions-custom.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-custom.xml
